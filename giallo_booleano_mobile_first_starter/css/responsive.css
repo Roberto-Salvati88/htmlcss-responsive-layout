@@ -1,0 +1,55 @@
+
+@media screen and (min-width: 768px) {
+
+  .recipe-origin {
+    display: inline;
+  }
+
+  .ads {
+    display: block;
+  }
+
+  .social-networks .label {
+    display: inline;
+    margin-left: 6px;
+  }
+
+  .quick-notes ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 36px;
+  }
+
+  .presentation img {
+    float: left;
+    margin: 0 24px 16px 0;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+
+
+  #topbar {
+    justify-content: flex-start;
+  }
+
+  .recipe-card {
+    display: flex;
+  }
+
+  .recipe-video {
+    flex-basis: 70%;
+   
+    height: 450px;
+  }
+
+  .recipe-info {
+    flex-basis: 30%;
+   
+
+  }
+
+  .quick-notes li {
+    flex-basis: 100%;
+  }
+}
